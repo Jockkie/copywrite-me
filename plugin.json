@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "copywrite-me",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copywriter for owners and makers: interview, live channel guidelines, the text and a scorecard of up to 50 elements with a score out of 100 and concrete fixes.",
   "author": {
     "name": "Jockkie Studio",

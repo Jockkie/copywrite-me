@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.0, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/copywrite-me/issues/new/choose).
+> **Version 0.1.1, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/copywrite-me/issues/new/choose).
 
 A copywriting skill for owners and makers who need a text that sells. It interviews you first, checks the current guidelines of your channel on the web, writes or rewrites the text, and scores it on a scorecard of up to 50 elements (opening, body, offer, close, proof, editing, channel fit) with a score out of 100, a visual before-and-after and concrete fixes.
 
