@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.1, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/copywrite-me/issues/new/choose).
+> **Version 0.1.2, beta.** Tested in Claude, partially validated on Hermes Agent; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/copywrite-me/issues/new/choose).
 
 A copywriting skill for owners and makers who need a text that sells. It interviews you first, checks the current guidelines of your channel on the web, writes or rewrites the text, and scores it on a scorecard of up to 50 elements (opening, body, offer, close, proof, editing, channel fit) with a score out of 100, a visual before-and-after and concrete fixes.
 
@@ -52,7 +52,7 @@ Copy `skills/copywrite-me` into the client's skills directory (for example `.age
 |----------|--------|-----------------|
 | Claude Code | Validated | The marketplace, manifest and hook pass `claude plugin validate`; the skill was tested in evaluation rounds with Claude models |
 | Claude.ai | Skill tested | The same `SKILL.md` as in the evaluations; the zip upload itself is not yet tested |
-| Hermes Agent | Untested | Built to the Agent Plugins specification |
+| Hermes Agent | Partially validated | The skill loads and `scripts/copy_score.py` runs; three real posts were scored with the scorecard. The interview flow and the guard hook are not tested there, and the hook is Claude Code-only |
 | Microsoft Copilot | Untested | Agent Skills upload (Premium). The interview and the method run; scripts only where Copilot runs code, and Monid and Flora are not connected there |
 | GitHub Copilot | Untested | Built to the Agent Skills format; it runs code, so the scripts work there, as in Claude Code |
 | ChatGPT, OpenClaw, Grok | Untested | Built to the Agent Skills format |
@@ -101,8 +101,10 @@ Eugene Schwartz's awareness levels and classic direct-response structure; scorec
 
 | Skill | For |
 |-------|-----|
-| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
+| [Forge](https://github.com/Jockkie/forge-skill) | Anyone whose agent should read first and guess less |
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
 | [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
 | [Find My Ikigai](https://github.com/Jockkie/find-my-ikigai) | Anyone looking for what makes life worth living |
 | [Align My Astro](https://github.com/Jockkie/align-my-astro) | Anyone who likes a daily reflection |
 
@@ -115,6 +117,8 @@ The skill refers you to the right type of professional when a problem needs one.
 - Website: https://www.jockkie.com
 - Email: info@jockkie.com
 - The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## License
 
