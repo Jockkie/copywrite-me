@@ -91,6 +91,8 @@ What you share stays with you. Personal data is never sent to external tools, an
 
 Every change runs the script tests and checks on GitHub (`.github/workflows/tests.yml`). The skill itself is tested with written evaluation cases (`evals/evals.json`) and full simulated conversations, graded by a separate model; results are in `evals/results`.
 
+**It is working if:** the score comes with the weak elements first and a fix per element; every number in the score is traceable to the scorecard reference; and nothing in the text is a claim you did not supply. If a score arrives without those three, the run failed, not the text.
+
 What changed per version is in the [changelog](CHANGELOG.md). Want to help? Read [CONTRIBUTING](CONTRIBUTING.md). Found a security problem? Report it privately through the Security tab ([how](SECURITY.md)), not in a public issue.
 
 ## Credits
